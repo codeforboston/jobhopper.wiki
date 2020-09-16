@@ -14,6 +14,17 @@ We track our issues on the current sprint's project board. The [Current Sprint B
 
 **If you're done with an issue, **please leave a final comment in the issue along with any related pull request. Anyone in the team can feel free to do reviews of issues and then comment to that effect. Once an issue is reviewed, I (or another delegate team member) will expect to do the merge of the pull request or any other admin work. 
 
+## Approach for Tagging/Pull Requests
+* You should be familiar with Git Commands prior to doing this work. 
+
+
+* Ensure you have a fork of the repo:
+# Make sure you're logged in to GitHub. 
+# Go to jobhopper here: https://github.com/codeforboston/jobhopper
+# in the upper right hand corner, click the fork button to create a fork.
+Create copy of the master branch of code for Boston as a fork. Recommended naming is ISS-# where # is the issue id for the code you're changing.
+* 
+
 **Once you're done with an issue,** you should feel free to grab an issue from the top (or near top) of the todo list that you think you can do with minimal help. 
 
 **If you think an issue is not clear,** please leave a comment and do a mention to me or the creator and we'll try to make it clear. 
