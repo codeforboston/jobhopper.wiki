@@ -42,8 +42,8 @@ If you think an issue is too big/hard/you cannot complete it, just write a comme
 - Commit and push your code up to your forked copy (in github, this is the version of the code with your name e.g. https://github.com/yourusername/jobhopper)
 - File a pull request (PR) from your copy to the latest target release branch. (currently V1.0.0)
 - Make a note in your ticket that the issue is ready for review. 
-- A member of the team will review your code, make comments etc as needed/approve the code if it looks good. 
-- A member of the team will then notice a "ready" piece of code for merge and merge it into the Versioned branch.
+- A member of the team will review your code, make comments etc as needed/approve the code if it looks good.
+- Once there's code that is approved, a team member will merge it into the Versioned branch.
 
 ## Build Flow
 Ideally once per sprint, a member of the team will "build" a full release of the code for the version in question, 
