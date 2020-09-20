@@ -31,3 +31,19 @@ Tab -> List or Visualization
 Table -> data={inputData}  (hide depending on tab)
 D3Visualization -> data={inputData} (hide depending on tab)
 
+
+***
+
+
+## General Idea: Create the App component Framework
+### Build API connection
+1. Build API structure and leverage static data and tests
+2. Connect API to use live data.
+### Create each subcomponent
+1. Build Component with static data and basic unit test
+2. Integrate component into App just to build up look-and-feel
+3. Connect the component with api and add snapshot-style testing
+### Final Integration of components
+1. Build interactions between components
+2. Update look and feel to combine together
+3. Prioritization of browser and form-factor types
