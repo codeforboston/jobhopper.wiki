@@ -1,5 +1,5 @@
 # Agenda for weekly meetings
-## Personal Catch Up 7:15-7:30; Admin 7:30-7:45; Breakout Coding from 7:45-8:45; Regroup 7:45-8:00
+## Personal Catch Up 7:15-7:30; Admin 7:30-7:45; Breakout Coding from 7:45-8:45; Regroup 8:45-9:00
 ## Standup: 
 ### Facilitator showing the sprint board (Refresh the group on the sprint goals/timeline)
 ### Groom new work (Faciliator showing the backlog board)
