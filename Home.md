@@ -11,9 +11,8 @@ This project is part of [Code For Boston](https://www.codeforboston.org/) which 
 Jobhopper is a project designed to provide a web-based interactive tool to leverage privately generated job transition data (hence jobhopper) with data from public sites like  [O*Net](https://services.onetcenter.org/) and [U.S. Bureau of Labor Statistics](https://www.bls.gov/) to provide information to help policy makers make programming and planning decisions. Two doctoral students and staff from the City of Somerville job development office initiated this project with Code for Boston and provided both the private data and set up interviews with professionals representing the four different personas being used to develop the criteria for the project. More details on the data are available in the [README.md](https://github.com/codeforboston/jobhopper/blob/master/README.md) file 
 
 ### Resources
-Our primary tools for this project (and Code For Boston generally) are [GitHub](http://www.github.com) and [Slack](http://cfb-public.slack.com). Once you have joined the project, you'll be added to a specific channel for the project. You'll need to create a github and slack account. Once you've done that, please post that information to Jed Pittman or Annie LaCorte. 
+Our primary tools for this project (and Code For Boston generally) are [GitHub](http://www.github.com) and [Slack](http://cfb-public.slack.com). Once you have joined the project, you'll be added to a specific channel for the project. You'll need to create a github and slack account. Once you've done that, please post that information to Jed Pittman or Annie LaCorte so we can keep github project kanban boards updated.
 
-One paragraph on expectations: 10hrs/wk, Tuesday's usually optional, but notify via slack, update assigned issue comments 1x/week.
 
 ### Git 
 Git is a source control system where we store code to keep it safe, to make sure we know how the code changed over time, and are able to automate actions with the code like combining different versions of files. 
