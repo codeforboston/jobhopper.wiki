@@ -69,9 +69,10 @@ If you think an issue is too big/hard/you cannot complete it, just write a comme
 - Make a new local branch to fix the issue. Recommended naming is ISS-# where # is the issue id for the code you're changing.
 - Make your changes on your local copy.
 - Test as much as possible locally.
+- When satisfied, do another pull from upstream to be sure nothing has changed prior to your finishing your work. Resolve any issues locally and rerun your automated testing.
 - Commit and push your code up to your forked copy (in github, this is the version of the code with your name e.g. https://github.com/yourusername/jobhopper)
-- File a pull request (PR) from your copy to the latest target release branch. (currently V1.0.0)
-- Make a note in your ticket that the issue is ready for review. 
+- File a pull request (PR) from your copy to the latest target release branch. (currently V1.0.0) Include your testing output and a summary of your changes including anything extra.
+- Make a note in your ticket that the issue is ready for review.
 - A member of the team will review your code, make comments etc as needed/approve the code if it looks good.
 - Once there's code that is approved, a team member will merge it into the Versioned branch.
 
