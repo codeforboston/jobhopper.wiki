@@ -37,3 +37,48 @@ Ran 2 tests in 0.047s
 
 OK
 Destroying test database for alias 'default'...
+
+Seed a database table with a csv (example provided was for states):
+1. you should have a postgres command line or query tool available and be familiar with it.
+
+Goal: Given a table that django migrations have created, we want to, for dev purposes, seed with data (in this case state data)
+Steps:
+<pre>
+/*
+since we decided this was the format of the data:
+{
+        "id": 5,
+        "state_name": "ARKANSAS",
+        "abbreviation": "AR"
+    },
+	*/
+
+-- create a fake table just to show the statement
+-- drop table jed_states_fake
+
+"State","Abbrev","Code"
+create table jed_states_fake(state varchar(255), abbrev varchar(255), code varchar(255))
+
+-- grab the file from here (see csv link in middle)
+-- https://worldpopulationreview.com/states/state-abbreviations
+-- save to my postgres dir see below... that worked (otherwise no go)
+
+COPY jed_states_fake from 'C:\Program Files\PostgreSQL\12\csvData.csv' with (format csv)
+
+select * from jed_states_fake
+
+--Create a fake table to simulate whatever the table was in django...assuming same layout as json above
+create table states_fake_django_data (id serial, state_name varchar(255), abbreviation varchar(255))
+
+--Copy just the relevant data to seed it.
+insert into states_fake_django_data(state_name, abbreviation)
+select state, code from jed_states_fake
+
+select * from states_fake_django_data
+
+--cleanup
+-- drop table jed_states_fake
+-- drop table states_fake_django_data
+</pre>
+
+-- Some credit to: https://stackoverflow.com/questions/2987433/how-to-import-csv-file-data-into-a-postgresql-table
