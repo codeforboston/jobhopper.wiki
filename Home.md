@@ -21,7 +21,7 @@ If you are not sure what git is, you should [learn about git](https://danielmies
 
 ### Expectations
 It goes without saying everyone should follow the [Code For Boston Code of Conduct](https://www.codeforboston.org/code-of-conduct/). Beyond that, this is an opportunity to learn and contribute whatever you can. 
-* People should plan to spend a minimum of 10 hours per month on the project if you want to be actively involved.
+* Participants who want to stay involved should plan to spend 10 hours per month on the project.
 * If you cannot make a Tuesday night session (730pm-930pm) that is fine as long as you're working your issue, just let folks know in slack in advance. 
 
 ### Next Steps
@@ -35,7 +35,7 @@ It goes without saying everyone should follow the [Code For Boston Code of Condu
 
 ## FAQ for Work a.k.a How to handle your issues:
 
-We track our issues on the current sprint's project board. The [Current Sprint Board](https://github.com/codeforboston/jobhopper/projects/2) has columns to show progress. As you work on the issue, move the issue into the correct column. (Some folks don't have permissions to move issues between columns due to the structuring of github's permissions -- so when these docs say to do that, just update the issue in comments and/or update the title of the issue and once we see the change, we'll move it for you.)
+We track our issues on the current sprint's project board. The [Current Sprint Board](https://github.com/codeforboston/jobhopper/projects/5) has columns to show progress. As you work on the issue, move the issue into the correct column. (Some folks don't have permissions to move issues between columns due to the structuring of github's permissions -- so when these docs say to do that, just update the issue in comments and/or update the title of the issue and once we see the change, we'll move it for you.)
 
 * ToDo - Items in the sprint that are scheduled to be done.
 * InProgress - Items in the sprint that are being worked on actively.
@@ -71,7 +71,7 @@ If you think an issue is too big/hard/you cannot complete it, just write a comme
 - Test as much as possible locally.
 - When satisfied, do another pull from upstream to be sure nothing has changed prior to your finishing your work. Resolve any issues locally and rerun your automated testing.
 - Commit and push your code up to your forked copy (in github, this is the version of the code with your name e.g. https://github.com/yourusername/jobhopper)
-- File a pull request (PR) from your copy to the latest target release branch. (currently V1.0.0) Include your testing output and a summary of your changes including anything extra.
+- File a pull request (PR) from your copy to the latest target release branch. (currently V1.1.0) Include your testing output and a summary of your changes including anything extra.
 - Make a note in your ticket that the issue is ready for review.
 - A member of the team will review your code, make comments etc as needed/approve the code if it looks good.
 - Once there's code that is approved, a team member will merge it into the Versioned branch.
