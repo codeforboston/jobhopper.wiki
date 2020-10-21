@@ -52,7 +52,6 @@ If you think an issue is not clear, please leave a comment and do a mention to J
 If you're stuck on an issue, reach out to other teammates if you think they can help using slack or comments. If you cannot get help for a period of time (1-2 days), then feel free to make a comment that the issue is blocked (with the reason). You can then put it back at the top of the todo column until it becomes unblocked. This will allow someone else to take it. Then you can take another item from the list. If any decisions/information is developed, add/update documentation so the entire team has it available.
 
 ### Filing New Issues
-
 We're generally trying to make sure that all items are done at the end of the sprint, and most that have been taken are done at the end of Tuesday night each week. To that end, keep issues small (1-2 hours of work). If needed, add an item to the ticket that says "enter issue(s) to continue x". That is perfectly fine. If you think the ticket warrants a large issue, that is fine, but mark that as (BIG) in the title. As we groom each week, we'll get better at this.
 
 If you think an issue is too big/hard/you cannot complete it, just write a comment in the issue and put it back in the todo list at the top. This should be rare. Only take an issue if you feel pretty confident you can do it yourself.
@@ -71,10 +70,20 @@ If you think an issue is too big/hard/you cannot complete it, just write a comme
 - Test as much as possible locally.
 - When satisfied, do another pull from upstream to be sure nothing has changed prior to your finishing your work. Resolve any issues locally and rerun your automated testing.
 - Commit and push your code up to your forked copy (in github, this is the version of the code with your name e.g. https://github.com/yourusername/jobhopper)
-- File a pull request (PR) from your copy to the latest target release branch. (currently V1.1.0) Include your testing output and a summary of your changes including anything extra.
+- File a pull request (PR) from your copy to the develop branch. Include your testing output and a summary of your changes including anything extra.
 - Make a note in your ticket that the issue is ready for review.
 - A member of the team will review your code, make comments etc as needed/approve the code if it looks good.
-- Once there's code that is approved, a team member will merge it into the Versioned branch.
+- Once there's code that is approved, a team member will merge it into the develop branch.
+
+## Code Review
+When you are doing a code review, check for the following:
+- The code change is linked to an issue in the current sprint.
+- You're sure that the code either addresses all of the requirements in the issue OR some, and an explanation (perhaps a follow up issue) is created; we want to be sure nothing gets lost.
+- You see that there is proof (or explanation) that the code has been tested. For UI, the jest testing output. For Django, the test output.
+- You understand/agree with the code changes. If there's something you don't understand, look it up or ask the contributor. This is a chance to learn. Once you're ok with the change, make a comment to that effect.
+- If you have permissions, merge the code into develop and close the related issue and bring to done column on the sprint board. (Otherwise, someone will see your comment and do that for you.)
+- NOTE: if there are ongoing discussions on a pull request, do not merge until there is agreement. 
+
 
 ## Build Flow
 Ideally once per sprint, a member of the team will "build" a full release of the code for the version in question, 
