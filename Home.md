@@ -35,7 +35,7 @@ It goes without saying everyone should follow the [Code For Boston Code of Condu
 
 ## FAQ for Work a.k.a How to handle your issues:
 
-We track our issues on the current sprint's project board. The [Current Sprint Board](https://github.com/codeforboston/jobhopper/projects/5) has columns to show progress. As you work on the issue, move the issue into the correct column. (Some folks don't have permissions to move issues between columns due to the structuring of github's permissions -- so when these docs say to do that, just update the issue in comments and/or update the title of the issue and once we see the change, we'll move it for you.)
+We track our issues on the current sprint's project board. The [Current Sprint Board](https://github.com/codeforboston/jobhopper/projects) has columns to show progress. As you work on the issue, move the issue into the correct column. (Some folks don't have permissions to move issues between columns due to the structuring of github's permissions -- so when these docs say to do that, just update the issue in comments and/or update the title of the issue and once we see the change, we'll move it for you.)
 
 * ToDo - Items in the sprint that are scheduled to be done.
 * InProgress - Items in the sprint that are being worked on actively.
