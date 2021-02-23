@@ -39,8 +39,7 @@ We track our issues on the current sprint's project board. The [Current Sprint B
 
 * ToDo - Items in the sprint that are scheduled to be done.
 * InProgress - Items in the sprint that are being worked on actively.
-* InTesting - Items that are code changes that require testing by the developer prior to being ready. Coding is done, testing is in progress.
-* InReview - Code and Testing are done, but someone (second set of eyes) should review for quality, especially merge requests.
+* InTesting - Code changes that require testing/validation prior to being merged. Coding is done, testing is in progress.
 * Done - Any issue that is worked on and finished OR closed because needs change.
 
 Try to only have one issue at a time and take issues that have downstream items that depend on them only if you can turn them around fairly fast. Any issue that gets no activity may be reassigned.
